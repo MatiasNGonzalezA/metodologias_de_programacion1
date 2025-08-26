@@ -1,0 +1,15 @@
+/Users/matiasgonzalez/Documents/metodologias_de_programacion1/Entrega1/bin/Debug/net7.0/Entrega1
+/Users/matiasgonzalez/Documents/metodologias_de_programacion1/Entrega1/bin/Debug/net7.0/Entrega1.deps.json
+/Users/matiasgonzalez/Documents/metodologias_de_programacion1/Entrega1/bin/Debug/net7.0/Entrega1.runtimeconfig.json
+/Users/matiasgonzalez/Documents/metodologias_de_programacion1/Entrega1/bin/Debug/net7.0/Entrega1.dll
+/Users/matiasgonzalez/Documents/metodologias_de_programacion1/Entrega1/bin/Debug/net7.0/Entrega1.pdb
+/Users/matiasgonzalez/Documents/metodologias_de_programacion1/Entrega1/obj/Debug/net7.0/Entrega1.csproj.AssemblyReference.cache
+/Users/matiasgonzalez/Documents/metodologias_de_programacion1/Entrega1/obj/Debug/net7.0/Entrega1.GeneratedMSBuildEditorConfig.editorconfig
+/Users/matiasgonzalez/Documents/metodologias_de_programacion1/Entrega1/obj/Debug/net7.0/Entrega1.AssemblyInfoInputs.cache
+/Users/matiasgonzalez/Documents/metodologias_de_programacion1/Entrega1/obj/Debug/net7.0/Entrega1.AssemblyInfo.cs
+/Users/matiasgonzalez/Documents/metodologias_de_programacion1/Entrega1/obj/Debug/net7.0/Entrega1.csproj.CoreCompileInputs.cache
+/Users/matiasgonzalez/Documents/metodologias_de_programacion1/Entrega1/obj/Debug/net7.0/Entrega1.dll
+/Users/matiasgonzalez/Documents/metodologias_de_programacion1/Entrega1/obj/Debug/net7.0/refint/Entrega1.dll
+/Users/matiasgonzalez/Documents/metodologias_de_programacion1/Entrega1/obj/Debug/net7.0/Entrega1.pdb
+/Users/matiasgonzalez/Documents/metodologias_de_programacion1/Entrega1/obj/Debug/net7.0/Entrega1.genruntimeconfig.cache
+/Users/matiasgonzalez/Documents/metodologias_de_programacion1/Entrega1/obj/Debug/net7.0/ref/Entrega1.dll
